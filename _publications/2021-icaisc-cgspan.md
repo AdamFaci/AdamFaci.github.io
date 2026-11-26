@@ -19,4 +19,4 @@ Conceptual Graphs (CGs) are a graph-based knowledge representation formalism. In
 
 The experimental study highlights that cgSpan is a functional CG Frequent Pattern Mining algorithm and that including CGs specificities results in a faster algorithm with more expressive results and less redundancy with vocabulary.
 
-[Read on HAL](https://hal-lirmm.ccsd.cnrs.fr/lirmm-03400687v1)
+[Read on HAL](https://hal-lirmm.ccsd.cnrs.fr/lirmm-03400687v1) · [arXiv](https://arxiv.org/abs/2110.15058)

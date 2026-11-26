@@ -7,7 +7,7 @@ collection: talks
 type: "Conference talk"
 permalink: /talks/2026-09-02-jadh-framing-the-source
 venue: "JADH 2026, Japanese Association for Digital Humanities"
-date: 2026-09-12
+date: 2026-09-13
 location: "Fukuoka, Japan (Kyushu University)"
 remote: true
 ---

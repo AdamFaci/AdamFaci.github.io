@@ -18,3 +18,5 @@ citation: 'Faci, A., Lesot, M.-J. and Laudy, C. (2021). "Fuzzy Conceptual Graphs
 Conceptual Graphs (CG) are a graph-based knowledge representation and reasoning formalism; fuzzy Conceptual Graphs (fCG) constitute an extension that enriches their expressiveness, exploiting the fuzzy set theory so as to relax their constraints at various levels.
 
 This paper proposes a comparative study of existing approaches over their respective advantages and possible limitations. The discussion revolves around three axes: (a) critical view of each approach and comparison with previous propositions from the state of the art; (b) presentation of the many possible interpretations of each definition to illustrate its potential and its limits; (c) clarification of the part of CG impacted by the definition as well as the relaxed constraint.
+
+[Read on HAL](https://hal-lirmm.ccsd.cnrs.fr/lirmm-03401184v1) · [arXiv](https://arxiv.org/abs/2111.00229)

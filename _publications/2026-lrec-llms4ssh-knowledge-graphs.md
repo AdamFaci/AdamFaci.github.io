@@ -24,4 +24,4 @@ This paper presents an on-going use case developed within the European project L
 
 By embedding model adaptation within research infrastructures and a structured legal and ethical compliance framework, the use case explores how domain-sensitive and regulation-aware generative AI can support SSH scholarship while preserving reliability and epistemic responsibility.
 
-[Read on HAL](https://hal.science/hal-05655701v1)
+[Read on HAL](https://hal.science/hal-05655701v1) · [arXiv](https://arxiv.org/abs/2607.05956)

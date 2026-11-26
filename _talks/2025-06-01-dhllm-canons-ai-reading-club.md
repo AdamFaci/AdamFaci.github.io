@@ -6,8 +6,8 @@ authors:
 collection: talks
 type: "Conference talk"
 permalink: /talks/2025-06-01-dhllm-canons
-venue: "DH@LLM, Sorbonne Université, CRIHN & IEA"
-date: 2025-06-01
+venue: "DH@LLM: « Grands modèles de langage et humanités numériques », Sorbonne Université, IEA de Paris and CRIHN"
+date: 2025-07-04
 location: "Paris, France"
 ---
 

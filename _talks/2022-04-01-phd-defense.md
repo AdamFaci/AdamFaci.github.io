@@ -6,7 +6,7 @@ collection: talks
 type: "PhD defence"
 permalink: /talks/2022-04-01-phd-defense
 venue: "LIP6, Sorbonne Université"
-date: 2022-04-01
+date: 2022-04-13
 location: "Paris, France"
 ---
 

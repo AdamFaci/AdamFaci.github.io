@@ -19,4 +19,4 @@ Conceptual Graphs (CGs) are a formalism to represent knowledge. However producin
 
 This paper proposes CG2A, an algorithm to build synthetic CGs exploiting most of their expressivity. CG2A takes as input constraints that constitute ontological knowledge including a vocabulary and a set of CGs with some label variables, called γ-CGs, as components of the generated CGs. Extensions also enable the automatic generation of the set of γ-CGs and vocabulary to ease the database generation and increase variability.
 
-[Read on HAL](https://hal-lirmm.ccsd.cnrs.fr/lirmm-03400751v1)
+[Read on HAL](https://hal-lirmm.ccsd.cnrs.fr/lirmm-03400751v1) · [arXiv](https://arxiv.org/abs/2110.14287)
